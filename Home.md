@@ -2,13 +2,16 @@
 ### for a easy diagram cycle
 
 ### HOW TO USE:
+```javascript
+<script type="text/javascript" src="http://code.jquery.com/jquery-latest.min.js"></script>
+```
+and smartCycle
+```javascript
+<script type="text/javascript" src="https://github.com/mhvdeveloper/smartCyle/blob/master/smartCycle.min.js"></script>
+```
 
-> <script type="text/javascript" src="http://code.jquery.com/jquery-latest.min.js"></script>
-> and smartCycle
-> <script type="text/javascript" src="https://github.com/mhvdeveloper/smartCyle/blob/master/smartCycle.min.js"></script>
-
-add in body
-
+in body
+```javascript
 <div class="anyone">
     <a class="sc_object">A</a>
     <a class="sc_object">B</a>
@@ -20,5 +23,8 @@ add in body
 </div>
 
 <script>
-$(".anyone").smartCycle();
+  $(".anyone").smartCycle();
 </script>
+```
+
+###OPTIONS:
