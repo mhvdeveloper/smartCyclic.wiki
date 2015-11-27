@@ -1,5 +1,5 @@
 # smartCycle.js
-### for a easy diagram cycle
+### easy diagram cycle
 
 ![smartCycle with only color](http://domtest.esy.es/smartCycle/sc.jpg)
 
@@ -48,3 +48,5 @@ $(".anyone").smartCycle({
     union:'false'//circle union, true or false, default: false
 });
 ```
+
+[view page](http://domtest.esy.es/smartCycle/)
